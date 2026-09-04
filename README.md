@@ -1,6 +1,6 @@
 # Rewertyn-Bulk-Image-to-MP4-Video-GeneratorPL
 Copyright (c) 2025 Marcin Matysek (RewertynPL) under MIT License
-
+double (*tab)[10];
 I. Project Design Assumptions (Business & Functional Level)
 1. Project Name and Purpose
 Project Name: Rewertyn Bulk Image-to-MP4 Video GeneratorPL
